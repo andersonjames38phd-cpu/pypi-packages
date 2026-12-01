@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Django",
+    "version": "6.1.3",
+    "summary": "A high-level Python web framework that encourages rapid development and clean, pragmatic design.",
+    "license": "BSD-3-Clause",
+    "requiresPython": ">=3.12",
+    "authors": "Django Software Foundation",
+    "maintainers": null,
+    "latestRelease": "2026-11-03",
+    "firstRelease": "2010-05-17",
+    "versionCount": 441,
+    "downloadsLast30Days": 52103766,
+    "downloadsLastWeek": null,
+    "downloadsLastDay": null,
+    "downloadRank": 462,
+    "dependencies": [
+      "asgiref",
+      "sqlparse",
+      "tzdata"
+    ],
+    "optionalDependencies": [
+      "argon2-cffi",
+      "bcrypt"
+    ],
+    "extras": [
+      "argon2",
+      "bcrypt"
+    ],
+    "developmentStatus": "Production/Stable",
+    "pythonVersions": [
+      "3.12",
+      "3.13",
+      "3.14",
+      "3.15"
+    ],
+    "frameworks": [
+      "Django"
+    ],
+    "topics": [
+      "Internet / WWW/HTTP",
+      "Internet / WWW/HTTP / Dynamic Content",
+      "Internet / WWW/HTTP / WSGI",
+      "Software Development / Libraries / Application Frameworks",
+      "Software Development / Libraries / Python Modules"
+    ],
+    "keywords": [],
+    "homepage": "https://www.djangoproject.com/",
+    "repository": "https://github.com/django/django",
+    "documentation": "https://docs.djangoproject.com/",
+    "issues": "https://code.djangoproject.com/",
+    "changelog": "https://docs.djangoproject.com/en/stable/releases/",
+    "yanked": false,
+    "url": "https://pypi.org/project/Django/",
+    "source": "search django"
+  },
+  {
+    "name": "djangorestframework",
+    "version": "3.18.3",
+    "summary": "Web APIs for Django, made easy.",
+    "license": "BSD-3-Clause",
+    "requiresPython": ">=3.10",
+    "authors": "Tom Christie",
+    "maintainers": null,
+    "latestRelease": "2026-10-06",
+    "firstRelease": "2011-02-21",
+    "versionCount": 145,
+    "downloadsLast30Days": 29441036,
+    "downloadsLastWeek": null,
+    "downloadsLastDay": null,
+    "downloadRank": 678,
+    "dependencies": [
+      "django"
+    ],
+    "optionalDependencies": [],
+    "extras": [],
+    "developmentStatus": "Production/Stable",
+    "pythonVersions": [
+      "3.10",
+      "3.11",
+      "3.12",
+      "3.13",
+      "3.14",
+      "3.15"
+    ],
+    "frameworks": [
+      "Django"
+    ],
+    "topics": [
+      "Internet / WWW/HTTP"
+    ],
+    "keywords": [],
+    "homepage": "https://www.django-rest-framework.org",
+    "repository": "https://github.com/encode/django-rest-framework",
+    "documentation": null,
+    "issues": null,
+    "changelog": "https://www.django-rest-framework.org/community/release-notes/",
+    "yanked": false,
+    "url": "https://pypi.org/project/djangorestframework/",
+    "source": "search django"
+  },
+  {
+    "name": "opentelemetry-instrumentation-django",
+    "version": "0.66b2",
+    "summary": "OpenTelemetry Instrumentation for Django",
+    "license": "Apache-2.0",
+    "requiresPython": ">=3.10",
+    "authors": "OpenTelemetry Authors",
+    "maintainers": null,
+    "latestRelease": "2026-10-29",
+    "firstRelease": "2020-08-14",
+    "versionCount": 73,
+    "downloadsLast30Days": 28866499,
+    "downloadsLastWeek": null,
+    "downloadsLastDay": null,
+    "downloadRank": 685,
+    "dependencies": [
+      "opentelemetry-api",
+      "opentelemetry-instrumentation-wsgi",
+      "opentelemetry-instrumentation",
+      "opentelemetry-semantic-conventions",
+      "opentelemetry-util-http"
+    ],
+    "optionalDependencies": [
+      "opentelemetry-instrumentation-asgi",
+      "django"
+    ],
+    "extras": [
+      "asgi",
+      "instruments"
+    ],
+    "developmentStatus": "Beta",
+    "pythonVersions": [
+      "3.10",
+      "3.11",
+      "3.12",
+      "3.13",
+      "3.14"
+    ],
+    "frameworks": [],
+    "topics": [],
+    "keywords": [],
+    "homepage": "https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-django",
+    "repository": "https://github.com/open-telemetry/opentelemetry-python-contrib",
+    "documentation": null,
+    "issues": null,
+    "changelog": null,
+    "yanked": false,
+    "url": "https://pypi.org/project/opentelemetry-instrumentation-django/",
+    "source": "search django"
+  }
+]
